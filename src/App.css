@@ -32,3 +32,41 @@
   display: block;
   color: red;
 }
+
+
+/* Pagination */
+
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.product-card {
+  border: 1px solid black;
+  width: 210px;
+  padding: 5px;
+  margin: 5px;
+}
+
+.product-image {
+  width: 200px;
+  height: 200px;
+}
+
+.pagination-cointainer {
+  display: flex;
+  justify-content: center;
+  margin: 8px;
+}
+
+.btns {
+  border: 1px solid black;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.active {
+  background-color: green;
+  border: 2px;
+}

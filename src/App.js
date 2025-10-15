@@ -1,10 +1,12 @@
 import "./App.css";
-import TabForm from "./components/TabForm/TabForm";
+import Pagination from "./components/Pagination/Pagination";
+// import TabForm from "./components/TabForm/TabForm";
 
 function App() {
   return (
     <div className="App">
-      <TabForm />
+      {/* <TabForm /> */}
+      <Pagination />
     </div>
   );
 }
